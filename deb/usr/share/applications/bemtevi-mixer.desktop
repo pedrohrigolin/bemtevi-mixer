@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Bemtevi Mixer
+Comment=Audio mixer
+Comment[pt_BR]=Mixer de áudio para Linux
+Exec=/usr/local/bin/bemtevi-mixer
+Icon=/usr/share/bemtevi-mixer/icons/bemtevi_mixer.svg
+Terminal=false
+Categories=Audio;AudioVideo;Settings;

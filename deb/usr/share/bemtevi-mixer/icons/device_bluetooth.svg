@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="256" height="256">
+  <!-- Badge azul característico do Bluetooth -->
+  <rect x="5" y="2.5" width="14" height="19" rx="7"
+        fill="#3b82f6"
+        stroke="#1e293b"
+        stroke-width="1.2"/>
+
+  <!-- Símbolo Bluetooth centralizado -->
+  <path d="M8.8 8.8 L15.2 15.2 L12 18.2 V5.8 L15.2 8.8 L8.8 15.2"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="1.9"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+</svg>

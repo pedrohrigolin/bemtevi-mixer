@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="256" height="256">
+  <!-- Alto-falante principal (alinhado à esquerda para dar folga às 3 ondas) -->
+  <path d="M2 9.8A1.3 1.3 0 0 1 3.3 8.5H5.6L10.0 4.8A0.9 0.9 0 0 1 11.5 5.5V18.5A0.9 0.9 0 0 1 10.0 19.2L5.6 15.5H3.3A1.3 1.3 0 0 1 2 14.2Z"
+        fill="#e5e7eb"
+        stroke="#1e293b"
+        stroke-width="1.2"
+        stroke-linejoin="round"/>
+
+  <!-- Níveis 1, 2 e 3: Ondas sonoras altas (amarelo Bemtevi) -->
+  <g fill="none" stroke="#eab308" stroke-width="2.0" stroke-linecap="round">
+    <path d="M14.2 9.0A4.2 4.2 0 0 1 14.2 15.0"/>
+    <path d="M16.3 6.9A7.2 7.2 0 0 1 16.3 17.1"/>
+    <path d="M18.4 4.8A10.2 10.2 0 0 1 18.4 19.2"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="256" height="256">
+  <!-- Carcaça da porta S/PDIF -->
+  <rect x="3.5" y="3.5" width="17" height="17" rx="3.2"
+        fill="#e5e7eb"
+        stroke="#1e293b"
+        stroke-width="1.2"/>
+
+  <!-- Cavidade chanfrada característica do conector óptico TOSLINK -->
+  <path d="M7.2 6.8 H16.8 V14.2 L14.4 17.2 H9.6 L7.2 14.2 Z"
+        fill="#1e293b"/>
+
+  <!-- Emissor de luz óptica vermelha no centro -->
+  <circle cx="12" cy="11.8" r="3.4" fill="#ef4444" opacity="0.32"/>
+  <circle cx="12" cy="11.8" r="2.0" fill="#ef4444"/>
+  <circle cx="12" cy="11.8" r="0.8" fill="#fef08a"/>
+</svg>

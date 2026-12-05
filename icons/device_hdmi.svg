@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="256" height="256">
+  <!-- Suporte e base da TV/Monitor -->
+  <path d="M10 16.5 H14 V19.5 H10 Z"
+        fill="#cbd5e1"
+        stroke="#1e293b"
+        stroke-width="1.2"
+        stroke-linejoin="round"/>
+  <rect x="7" y="19.2" width="10" height="2" rx="1"
+        fill="#e5e7eb"
+        stroke="#1e293b"
+        stroke-width="1.2"/>
+
+  <!-- Moldura da TV/Monitor -->
+  <rect x="2.5" y="3.5" width="19" height="13.2" rx="2"
+        fill="#e5e7eb"
+        stroke="#1e293b"
+        stroke-width="1.2"/>
+
+  <!-- Tela interna escura -->
+  <rect x="4.5" y="5.5" width="15" height="9.2" rx="0.9"
+        fill="#1e293b"/>
+
+  <!-- Barras minimalistas de áudio na tela (amarelo Bemtevi) -->
+  <g fill="#eab308">
+    <rect x="8.6" y="9.8" width="1.6" height="3.2" rx="0.8"/>
+    <rect x="11.2" y="7.4" width="1.6" height="5.6" rx="0.8"/>
+    <rect x="13.8" y="8.8" width="1.6" height="4.2" rx="0.8"/>
+  </g>
+</svg>

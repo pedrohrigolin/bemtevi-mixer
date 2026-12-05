@@ -1,0 +1,12 @@
+#!/bin/bash
+set -e
+
+echo ""
+echo "Bemtevi Mixer installed successfully."
+echo ""
+echo "To enable autostart (XFCE):"
+echo "  cp /usr/share/bemtevi-mixer/bemtevi-mixer-autostart.desktop /etc/xdg/autostart/bemtevi-mixer.desktop"
+echo ""
+echo "To disable autostart:"
+echo "  rm -f /etc/xdg/autostart/bemtevi-mixer.desktop"
+echo ""

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Bemtevi Mixer
+Comment=Audio mixer (minimized to system tray)
+Comment[pt_BR]=Mixer de áudio (minimizado na bandeja)
+Exec=/usr/local/bin/bemtevi-mixer --minimized
+Icon=/usr/share/bemtevi-mixer/icons/bemtevi_mixer.svg
+Terminal=false
+OnlyShowIn=XFCE;
+X-GNOME-Autostart-enabled=true

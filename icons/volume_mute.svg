@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="256" height="256">
+  <!-- Alto-falante (levemente atenuado no estado mudo) -->
+  <path d="M2 9.8A1.3 1.3 0 0 1 3.3 8.5H5.6L10.0 4.8A0.9 0.9 0 0 1 11.5 5.5V18.5A0.9 0.9 0 0 1 10.0 19.2L5.6 15.5H3.3A1.3 1.3 0 0 1 2 14.2Z"
+        fill="#9ca3af"
+        stroke="#1e293b"
+        stroke-width="1.2"
+        stroke-linejoin="round"/>
+
+  <!-- X vermelho indicando áudio silenciado -->
+  <g stroke="#ef4444" stroke-width="2.3" stroke-linecap="round">
+    <line x1="15.0" y1="9.2" x2="20.6" y2="14.8"/>
+    <line x1="20.6" y1="9.2" x2="15.0" y2="14.8"/>
+  </g>
+</svg>
