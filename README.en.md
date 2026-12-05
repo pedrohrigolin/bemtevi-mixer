@@ -6,6 +6,10 @@ I needed an audio mixer for XFCE because I didn't like the native options and co
 
 > **Development note:** this project was built entirely with AI (**Claude** by Anthropic and **Gemini** by Google) — including all SVG icons, which were created by Gemini. I **did not review the code** and I have no experience developing this kind of application. However, it has been **extensively tested** across multiple scenarios, hardware platforms, architectures, and OS/desktop combinations (see [Tested Environments](#tested-environments)).
 
+<p align="center">
+  <img src="docs/preview.png" alt="Bemtevi Mixer interface preview" width="480">
+</p>
+
 ## Table of Contents
 
 - [What it does](#what-it-does)
