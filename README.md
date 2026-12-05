@@ -7,7 +7,7 @@ Eu estava precisando de um mixer de som para o XFCE, porque não gostava das op�
 > **Nota sobre o desenvolvimento:** este projeto foi inteiramente desenvolvido com o auxílio de IA (**Claude** da Anthropic e **Gemini** do Google) — inclusive todos os ícones SVG foram criados pelo Gemini. Eu **não revisei o código** e não tenho experiência nesse tipo de aplicação. No entanto, o programa foi **amplamente testado** em vários cenários, hardwares, arquiteturas e combinações de sistema operacional e ambiente gráfico (veja [Ambientes Testados](#ambientes-testados)).
 
 <p align="center">
-  <img src="docs/preview.png" alt="Interface do Bemtevi Mixer" width="480">
+  <img src="docs/preview_pt.png" alt="Interface do Bemtevi Mixer" width="480">
 </p>
 
 ## Índice
