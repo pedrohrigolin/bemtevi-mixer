@@ -104,6 +104,8 @@ sudo dpkg -i bemtevi-mixer_1.0.0_all.deb
 sudo apt -f install
 ```
 
+> **Verificação de integridade:** o checksum **SHA256** de cada versão está disponível na [página de Releases](https://github.com/pedrohrigolin/bemtevi-mixer/releases) e pode ser conferido com `sha256sum bemtevi-mixer_1.0.0_all.deb`.
+
 ---
 
 ## Como Usar
