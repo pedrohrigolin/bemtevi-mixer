@@ -91,7 +91,7 @@ Although testing was performed on the environments above, since this is an `Arch
 
 ## Installation
 
-Download `bemtevi-mixer_1.0.0_all.deb` and install it with `apt` (which automatically resolves dependencies, including `librsvg2-common`):
+Download [`bemtevi-mixer_1.0.0_all.deb`](https://github.com/pedrohrigolin/bemtevi-mixer/releases/download/v1.0.0/bemtevi-mixer_1.0.0_all.deb) and install it with `apt` (which automatically resolves dependencies, including `librsvg2-common`):
 
 ```bash
 sudo apt install ./bemtevi-mixer_1.0.0_all.deb
