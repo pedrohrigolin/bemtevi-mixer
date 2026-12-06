@@ -1,0 +1,10 @@
+# Build artifacts and packages (distributed via GitHub Releases)
+*.deb
+*.sha256
+build/
+dist/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class

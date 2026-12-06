@@ -29,6 +29,7 @@ I needed an audio mixer for XFCE because I didn't like the native options and co
   - [Device detection and friendly names](#device-detection-and-friendly-names)
   - [GTK 3.18 and 3.20+ compatibility](#gtk-318-and-320-compatibility)
 - [Uninstallation](#uninstallation)
+- [License](#license)
 
 ---
 
@@ -250,3 +251,9 @@ sudo rm -f /etc/xdg/autostart/bemtevi-mixer.desktop
 # or, if installed per-user:
 rm -f ~/.config/autostart/bemtevi-mixer.desktop
 ```
+
+---
+
+## License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details. The bundled `pulsectl` library included in the `.deb` package is also distributed under the MIT License (see `/usr/share/doc/bemtevi-mixer/copyright`).

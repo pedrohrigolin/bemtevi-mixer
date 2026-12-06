@@ -29,6 +29,7 @@ Eu estava precisando de um mixer de som para o XFCE, porque não gostava das op�
   - [Detecção de dispositivos e nomes](#detecção-de-dispositivos-e-nomes)
   - [Compatibilidade GTK 3.18 e 3.20+](#compatibilidade-gtk-318-e-320)
 - [Desinstalação](#desinstalação)
+- [Licença](#licença)
 
 ---
 
@@ -249,3 +250,9 @@ Se você habilitou o autostart, remova também o atalho correspondente:
 sudo rm -f /etc/xdg/autostart/bemtevi-mixer.desktop
 rm -f ~/.config/autostart/bemtevi-mixer.desktop
 ```
+
+---
+
+## Licença
+
+Este projeto está licenciado sob a **Licença MIT** — veja o arquivo [LICENSE](LICENSE) para mais detalhes. A biblioteca `pulsectl` embutida no pacote `.deb` também é distribuída sob a licença MIT (detalhes em `/usr/share/doc/bemtevi-mixer/copyright`).
